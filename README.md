@@ -1,6 +1,6 @@
 <div align="center">
 
-# Scrapbook Portfolio
+<img src="public/banner.png" alt="Scrapbook Portfolio" width="100%">
 
 A portfolio template with pastel folders, Polaroid-style project cards and a local visual editor.
 
