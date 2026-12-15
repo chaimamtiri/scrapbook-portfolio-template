@@ -13,11 +13,13 @@ A portfolio template with pastel folders, Polaroid-style project cards and a loc
 
 *Three of the five project covers included in the template.*
 
-[**Use this template**](https://github.com/chaimamtiri/scrapbook-portfolio-template/generate) · [Quick start](#quick-start) · [Customize your portfolio](#customize-your-portfolio) · [Build for visitors](#build-for-visitors)
+[**🌐 Live Demo**](https://chaimamtiri.github.io/scrapbook-portfolio-template/) · [**✨ Use this template**](https://github.com/chaimamtiri/scrapbook-portfolio-template/generate) · [**📖 Documentation**](#quick-start)
 
 </div>
 
 ## What you can create
+The live demo features a fictional profile and five sample projects. Your copy starts blank. The demo workflow runs only in the original repository.
+
 
 Give each project a cover, a short story, a list of technologies and a link to the code or demo. Visitors can filter projects by technology, switch between grid and list views, and explore your profile, background and contact details.
 

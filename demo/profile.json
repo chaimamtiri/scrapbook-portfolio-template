@@ -1,0 +1,46 @@
+{
+  "profile": {
+    "name": "Lina Morel",
+    "role": "Développeuse web et designer d’interfaces",
+    "school": "Portfolio de démonstration",
+    "location": "Nice, France",
+    "photo": "nice.webp",
+    "bio": "Je m’appelle Lina. Je collectionne les cartes de train, les appareils photo et les petits casse-têtes. Sur le web, ça donne des cartes interactives, des carnets de voyage et des expériences en 3D.\n\nCe profil et ses cinq projets sont fictifs. Le lien GitHub ouvre le modèle qui a servi à créer cette démo.",
+    "journey": "2026 · Développement web indépendant\nJe crée des outils pour les petites équipes, du premier croquis à la mise en ligne.\n\n2025 · Stage en design d’interface\nJ’ai testé des parcours de réservation sur mobile et conçu des composants accessibles.\n\n2022 – 2025 · Licence informatique\nJ’ai découvert les graphes, la programmation web et la visualisation de données.",
+    "email": "lina.morel@example.com",
+    "github": "https://github.com/chaimamtiri/scrapbook-portfolio-template",
+    "linkedin": ""
+  },
+  "projects": [
+    {
+      "title": "Carnet de vol",
+      "tags": "React, TypeScript, PostgreSQL",
+      "description": "Comment retrouver une escale sans fouiller dans ses e-mails ? J’ai regroupé les vols d’un voyage sur une frise. Chaque billet indique les horaires locaux et le temps disponible avant le départ suivant.",
+      "image": "flight.webp", "url": "", "draft": false
+    },
+    {
+      "title": "Rails d’Europe",
+      "tags": "Java, Graphes",
+      "description": "Sur cette carte, on choisit deux villes et on compare le trajet le plus court avec celui qui demande le moins de changements. Les gares forment les sommets du graphe et les liaisons portent la durée du trajet.",
+      "image": "train.webp", "url": "", "draft": false
+    },
+    {
+      "title": "Cube Atelier",
+      "tags": "TypeScript, Three.js",
+      "description": "Un cube en trois dimensions pour apprendre des séquences de rotations. On peut ralentir la lecture ou revenir au mouvement précédent pour comprendre comment une pièce a changé de position.",
+      "image": "cube.webp", "url": "", "draft": false
+    },
+    {
+      "title": "Jardin logique",
+      "tags": "Java, Électronique",
+      "description": "Un simulateur de circuits conçu pour les premiers cours de logique. On relie des portes et on change les entrées pour voir quels signaux atteignent la sortie. Une table de vérité permet de vérifier ses prédictions.",
+      "image": "chip.webp", "url": "", "draft": false
+    },
+    {
+      "title": "Bureau de studio",
+      "tags": "React, PostgreSQL",
+      "description": "Un tableau de bord pour un studio de création. Chaque fiche rassemble les livrables, les validations et les échéances d’un client. Un filtre permet d’isoler les projets qui attendent un retour.",
+      "image": "erp.webp", "url": "", "draft": false
+    }
+  ]
+}
