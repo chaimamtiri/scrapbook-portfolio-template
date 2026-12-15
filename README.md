@@ -1,32 +1,58 @@
+<div align="center">
+
 # Scrapbook Portfolio
 
-Un portfolio en français inspiré des albums photo, avec des onglets pastel, des projets en Polaroid et un éditeur local. Construit avec React, TypeScript et Vite.
+A portfolio template with pastel folders, Polaroid-style project cards and a local visual editor.
 
-![Illustration du modèle](public/erp.webp)
+![React](https://img.shields.io/badge/React-19-B9CCDB?style=flat-square&logo=react&logoColor=271E1D)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-EDBBC2?style=flat-square&logo=typescript&logoColor=271E1D)
+![Vite](https://img.shields.io/badge/Vite-8-F2D89E?style=flat-square&logo=vite&logoColor=271E1D)
+![Node.js](https://img.shields.io/badge/Node.js-24-C1CEAF?style=flat-square&logo=nodedotjs&logoColor=271E1D)
 
-## Commencer
+<img src="public/flight.webp" width="31%" alt="Miniature plane on a pink boarding pass"> <img src="public/train.webp" width="31%" alt="Vintage train on a map of Europe"> <img src="public/cube.webp" width="31%" alt="Pastel puzzle cube on graph paper">
 
-1. Créez votre propre dépôt avec **Use this template** si cette option est disponible, ou téléchargez le ZIP et décompressez-le.
-2. Installez [Node.js](https://nodejs.org/) 22.13 ou supérieur (version 24 recommandée).
-3. Dans un terminal ouvert dans le dossier contenant package.json, exécutez les deux commandes suivantes.
+*Three of the five project covers included in the template.*
+
+[**Use this template**](https://github.com/chaimamtiri/scrapbook-portfolio-template/generate) · [Quick start](#quick-start) · [Customize your portfolio](#customize-your-portfolio) · [Build for visitors](#build-for-visitors)
+
+</div>
+
+## What you can create
+
+Give each project a cover, a short story, a list of technologies and a link to the code or demo. Visitors can filter projects by technology, switch between grid and list views, and explore your profile, background and contact details.
+
+The editor runs on your computer. Once the project is running, you can update all your content without editing code. The interface is in French, and you can write your content in any language.
+
+## Quick start
+
+1. Select **Use this template** on GitHub and create your own repository.
+2. Clone your new repository or download and extract its ZIP.
+3. Install [Node.js](https://nodejs.org/) 24 LTS. Open a terminal in the folder containing `package.json`.
+4. Run the following commands.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Ouvrez l’adresse **http://127.0.0.1:5173** ou le port affiché par Vite. Conservez le terminal ouvert. Pour arrêter le serveur, utilisez Ctrl+C.
+Open the **127.0.0.1** address printed by Vite, usually [http://127.0.0.1:5173](http://127.0.0.1:5173). Keep the terminal open while editing. Press **Ctrl+C** to stop the server.
 
-## Créer votre portfolio
+## Customize your portfolio
 
-- Dans **Personnaliser**, choisissez **Modifier mon profil**. Indiquez votre nom, votre activité, votre formation, votre ville, une photo, une biographie et votre parcours. Les coordonnées sont facultatives. Utilisez des liens complets avec https://.
-- Choisissez **Ajouter un projet**. Saisissez un titre et une description, puis des technologies séparées par des virgules. Ajoutez un lien vers votre dépôt ou votre démo et choisissez une des cinq illustrations ou importez une image.
-- Le crayon permet de modifier une fiche. La corbeille demande confirmation.
-- **Enregistrer** écrit sur votre ordinateur. Les données visibles vont dans `portfolio.json`, y compris les photos importées et compressées. Les brouillons restent dans `.drafts.json`, ignoré par Git. Conservez une copie privée de ce fichier si vous changez de machine. Ne l’ajoutez jamais manuellement au dépôt.
-- Utilisez une seule fenêtre d’édition à la fois. Pour modifier le JSON manuellement, arrêtez le serveur puis relancez-le. Les images du dossier public sont référencées par leur nom, par exemple `cube.webp`.
-- Les fichiers du dépôt public et leur historique sont consultables par tous. Ne mettez ni secret ni coordonnées privées dans le profil. Passer un ancien projet en brouillon ne retire pas les anciennes versions de Git.
+| In the editor | What to do |
+| --- | --- |
+| **Personnaliser → Modifier mon profil** | Replace the sample photo and text. Add your bio, background and optional contact links. |
+| **Personnaliser → Ajouter un projet** | Enter a title and description. Separate technologies with commas, such as `React, TypeScript`. |
+| **Image de couverture** | Choose one of five illustrations or upload your own image. |
+| **Garder en brouillon** | Keep an unfinished project local until you are ready to show it. |
+| **Enregistrer** | Save changes to files on your computer. |
 
-## Vérifier la version destinée aux visiteurs
+Use the pencil icon to edit a project or the trash icon to remove it. To publish a draft in your next build, edit it, clear **Garder en brouillon** and save.
+
+> [!IMPORTANT]
+> Everything in `portfolio.json` and `public/` can be seen by visitors. Only include information you want to share. Drafts are stored in `.drafts.json`, which Git ignores. Back up that file privately if you move computers. Moving a previously published project to drafts does not erase its Git history.
+
+## Build for visitors
 
 ```sh
 npm test
@@ -34,24 +60,24 @@ npm run build
 npm run preview
 ```
 
-Ouvrez l’adresse indiquée. La version construite dans `dist/` est statique et sans bouton de gestion. Elle fonctionne aussi dans un sous-dossier. Aucun compte externe ou serveur de données n’est requis. Rien ne se publie automatiquement.
+Open the preview address shown in your terminal. The visitor version has no editing controls. To change your content, return to `npm run dev`.
 
-## Partager ce modèle sur GitHub
+The build produces a static site in `dist/`. Deploy the contents of that folder to a static host. If your host builds directly from Git, use `npm ci` to install dependencies, `npm run build` to build, and `dist` as the output directory. Saving locally does not update a live site. Rebuild and redeploy after changes.
 
-Pour proposer le modèle, gardez le profil générique et la liste de projets vide. Créez un dépôt vide, puis envoyez le contenu de ce dossier. Le fichier package.json doit être à la racine du dépôt. Dans les paramètres généraux du dépôt, activez **Template repository**. Chaque personne pourra alors créer sa propre copie avec **Use this template**. Précisez les conditions de réutilisation que vous souhaitez accorder avant diffusion.
+## Project files
 
-Pour publier votre propre portfolio sur un hébergement statique, utilisez le contenu de `dist/` après compilation. Pour GitHub Pages avec un processus de compilation, utilisez `npm ci`, puis `npm run build` et choisissez `dist` comme dossier à déployer. Le dépôt source seul ne constitue pas un site compilé.
-
-## Organisation
-
-| Fichier | Rôle |
+| Path | Purpose |
 | --- | --- |
-| portfolio.json | Profil et projets visibles |
-| public/ | Photos et illustrations générées pour le modèle |
-| src/main.tsx | Interface et formulaires |
-| src/globals.css | Couleurs, dossiers et mise en page |
-| vite.config.js | Sauvegarde locale et chemins relatifs |
-| content.js | Validation et séparation des brouillons |
-| content.test.js | Tests automatisés |
+| [portfolio.json](portfolio.json) | Profile, visible projects and uploaded images |
+| [public/](public/) | Built-in cover illustrations, photos and textures |
+| [src/main.tsx](src/main.tsx) | Portfolio views and editing forms |
+| [src/globals.css](src/globals.css) | Color palette, typography and responsive layout |
+| [vite.config.js](vite.config.js) | Local editing and file storage |
+| [content.js](content.js) | Content validation and draft separation |
+| [content.test.js](content.test.js) | Automated tests for content handling |
 
-Les polices Caveat et DM Sans sont fournies par Fontsource. Les icônes proviennent de Lucide. Le serveur de développement est réservé à votre ordinateur. Ne l’exposez pas sur Internet.
+## Credits and license
+
+Created by [Chaima Mtiri](https://github.com/chaimamtiri). The template uses [Lucide](https://lucide.dev/) icons and [Caveat](https://fontsource.org/fonts/caveat) and [DM Sans](https://fontsource.org/fonts/dm-sans) from Fontsource. The included cover illustrations were generated with AI.
+
+See [LICENSE](LICENSE) for reuse terms.
