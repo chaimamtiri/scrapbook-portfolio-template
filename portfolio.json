@@ -1,0 +1,15 @@
+{
+  "profile": {
+    "name": "Votre nom",
+    "role": "Votre métier ou domaine d’études",
+    "school": "Votre école ou entreprise",
+    "location": "Votre ville",
+    "photo": "nice.webp",
+    "bio": "Présentez vos centres d’intérêt, vos compétences et ce que vous aimez créer.",
+    "journey": "Ajoutez vos formations, stages et expériences ici.",
+    "email": "",
+    "github": "",
+    "linkedin": ""
+  },
+  "projects": []
+}
