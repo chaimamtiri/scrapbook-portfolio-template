@@ -9,17 +9,30 @@ A portfolio template with pastel folders, Polaroid-style project cards and a loc
 ![Vite](https://img.shields.io/badge/Vite-8-F2D89E?style=flat-square&logo=vite&logoColor=271E1D)
 ![Node.js](https://img.shields.io/badge/Node.js-24-C1CEAF?style=flat-square&logo=nodedotjs&logoColor=271E1D)
 
-<img src="public/flight.webp" width="31%" alt="Miniature plane on a pink boarding pass"> <img src="public/train.webp" width="31%" alt="Vintage train on a map of Europe"> <img src="public/cube.webp" width="31%" alt="Pastel puzzle cube on graph paper">
-
-*Three of the five project covers included in the template.*
-
 [**🌐 Live Demo**](https://chaimamtiri.github.io/scrapbook-portfolio-template/) · [**✨ Use this template**](https://github.com/chaimamtiri/scrapbook-portfolio-template/generate) · [**📖 Documentation**](#quick-start)
 
 </div>
 
-## What you can create
-The live demo features a fictional profile and five sample projects. Your copy starts blank. The demo workflow runs only in the original repository.
+## Preview
 
+### Desktop
+
+Browse the sample projects by technology or switch from the card grid to a list.
+
+[![Desktop portfolio showing pastel folder tabs and three project cards](docs/preview/desktop.webp)](https://chaimamtiri.github.io/scrapbook-portfolio-template/)
+
+### Mobile and visual editor
+
+<p align="center">
+  <a href="docs/preview/mobile.webp"><img src="docs/preview/mobile.webp" width="30%" alt="Mobile layout with the first project and technology filters"></a>
+  <a href="docs/preview/editor.webp"><img src="docs/preview/editor.webp" width="63%" alt="Local project editor showing the description, technology tags, five cover choices and draft option"></a>
+</p>
+
+The mobile layout stacks the cards in one column. To open the editor on your computer, run `npm run dev`, select **Personnaliser** and click the pencil beside a project. The [live demo](https://chaimamtiri.github.io/scrapbook-portfolio-template/) is read-only.
+
+## What you can create
+
+The live demo features a fictional profile and five sample projects. Your copy starts blank. The demo workflow runs only in the original repository.
 
 Give each project a cover, a short story, a list of technologies and a link to the code or demo. Visitors can filter projects by technology, switch between grid and list views, and explore your profile, background and contact details.
 
